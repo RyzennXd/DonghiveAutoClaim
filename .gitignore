@@ -1,0 +1,8 @@
+.termux/
+.ssh/
+.bash_history
+test.py
+test.sh
+.gradle/
+build/
+app/build/
